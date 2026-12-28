@@ -16,10 +16,10 @@ app.use(cors());
 app.use(express.json());
 
 const connection = mysql.createConnection({
-  host: 'localhost',
+  host: 'cgv-database',
   user: 'root',
   password: '',
-  database: 'cgv'
+  database: 'CGV'
 });
 
 connection.connect((err) => {
