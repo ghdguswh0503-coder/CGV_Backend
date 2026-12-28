@@ -18,7 +18,7 @@ app.use(express.json());
 const connection = mysql.createConnection({
   host: 'cgv-database',
   user: 'root',
-  password: '',
+  password: '1234',
   database: 'CGV'
 });
 
