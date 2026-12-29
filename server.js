@@ -16,7 +16,7 @@ app.use(cors());
 app.use(express.json());
 
 const connection = mysql.createConnection({
-  host: 'cgv-database',
+  host: 'https://port-0-cgv-backend-my71m9bo57ed6834.sel3.cloudtype.app',
   user: 'root',
   password: '1234',
   database: 'CGV'
