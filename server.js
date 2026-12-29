@@ -873,7 +873,9 @@ app.get('/theater', (req, res) => {
     SELECT
       theater_no,
       region_no,
-      theater_name
+      theater_name,
+      theater_address,
+      theater_tel
     FROM theater
     ORDER BY region_no, theater_no
   `;
