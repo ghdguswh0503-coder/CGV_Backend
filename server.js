@@ -963,7 +963,7 @@ app.get('/movie/stats', (req, res) => {
 
 app.get('/movie', (req, res) => {
   connection.query(
-    'SELECT * FROM movie',
+    'SELECT * FROM movie ORDER BY NO desc',
     (err, result) => {
       if (err) {
         console.log('영화 목록 조회 오류 : ', err);
